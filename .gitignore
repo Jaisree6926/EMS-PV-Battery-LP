@@ -13,6 +13,9 @@ results/plans.pkl
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
+results/table_forecast_comparison.csv
+results/table_forecast_errors.csv
+results/table_forecast_stress.csv
 
 # VS Code settings
 .vscode/
