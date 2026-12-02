@@ -1,0 +1,19 @@
+# Dataset files
+data/Dataset/
+data/PV_Battery_EMS_Operational_Dataset/
+data/*.zip
+
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Generated temporary files
+results/plans.pkl
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# VS Code settings
+.vscode/
+.DS_Store

@@ -1,0 +1,13 @@
+scenario,controller,grid_import_kWh,grid_dependency_%,pv_curtailed_kWh,net_cost_cu,soc_violations,load_kWh,pv_kWh
+none,rule-based baseline (PV-only charging),9088.93,63.83,0.0,63425.79,0.0,14240.08,4786.29
+none,"LP, PV-only charging",9781.7,68.69,0.0,60529.23,0.0,14240.08,4786.29
+none,"LP, grid charging allowed",11641.53,58.91,0.0,58538.06,0.0,14240.08,4786.29
+pv_drop,rule-based baseline (PV-only charging),9491.86,66.66,0.0,65856.04,0.0,14240.08,4352.57
+pv_drop,"LP, PV-only charging",10165.45,71.39,0.0,62834.99,0.0,14240.08,4352.57
+pv_drop,"LP, grid charging allowed",12020.84,61.58,0.0,60813.92,0.0,14240.08,4352.57
+load_spike,rule-based baseline (PV-only charging),9690.34,65.28,0.0,67338.67,0.0,14844.72,4786.29
+load_spike,"LP, PV-only charging",10381.99,69.94,0.0,64425.07,0.0,14844.72,4786.29
+load_spike,"LP, grid charging allowed",12241.59,60.54,0.0,62421.03,0.0,14844.72,4786.29
+both,rule-based baseline (PV-only charging),10094.76,68.0,0.0,69770.82,0.0,14846.03,4351.31
+both,"LP, PV-only charging",10766.78,72.52,0.0,66728.59,0.0,14846.03,4351.31
+both,"LP, grid charging allowed",12623.25,63.11,0.0,64702.13,0.0,14846.03,4351.31

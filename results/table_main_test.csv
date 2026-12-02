@@ -1,0 +1,6 @@
+,grid_import_kWh,grid_dependency_%,pv_utilization_%,pv_curtailed_kWh,pv_exported_kWh,battery_throughput_kWh,grid_cost_cu,net_cost_cu,soc_violations,days,load_kWh,pv_kWh,net_cost_vs_baseline_%
+measured (recorded operation),10155.16,71.31,,,692.35,3224.6,67349.45,67313.35,0.0,75.0,14240.08,4786.29,6.13
+rule-based baseline (PV-only charging),9088.93,63.83,95.79,0.0,201.39,1356.75,61160.78,63425.79,0.0,75.0,14240.08,4786.29,0.0
+hand-written TOU rule (grid charging),11641.53,58.91,87.53,0.0,596.64,4913.75,64902.47,58538.06,0.0,75.0,14240.08,4786.29,-7.71
+"LP, PV-only charging",9781.7,68.69,91.68,0.0,398.14,3252.43,60248.34,60529.23,0.0,75.0,14240.08,4786.29,-4.57
+"LP, grid charging allowed",11641.53,58.91,87.53,0.0,596.64,4913.75,64902.47,58538.06,0.0,75.0,14240.08,4786.29,-7.71

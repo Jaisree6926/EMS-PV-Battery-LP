@@ -1,0 +1,4 @@
+controller,grid_import_kWh,grid_cost_cu,net_cost_cu,pv_exported_kWh,battery_throughput_kWh,grid_cost_vs_baseline_%,net_cost_vs_baseline_%
+rule-based baseline (PV-only charging),9522.56,63673.04,64055.5,164.39,960.11,0.0,0.0
+"LP, PV-only charging",10020.57,61683.38,60873.97,364.44,3523.81,-3.12,-4.97
+"LP, grid charging allowed",10294.38,59513.86,58538.06,596.64,3566.6,-6.53,-8.61

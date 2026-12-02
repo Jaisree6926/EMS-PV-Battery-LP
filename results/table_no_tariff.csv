@@ -1,0 +1,9 @@
+,grid_import_kWh,grid_dependency_%,pv_utilization_%,pv_curtailed_kWh,pv_exported_kWh,battery_throughput_kWh,soc_violations,days,load_kWh,pv_kWh
+measured (recorded),10155.16,71.31,,,692.35,3224.6,0.0,75.0,14240.08,4786.29
+rule-based baseline,9088.93,63.83,95.79,0.0,201.39,1356.75,0.0,75.0,14240.08,4786.29
+"LP, objective as in draft (no stored-energy value)",9382.38,65.89,87.53,0.0,596.64,668.05,0.0,75.0,14240.08,4786.29
+"LP + stored-energy value, flat price",9088.93,63.83,95.79,0.0,201.39,1356.75,0.0,75.0,14240.08,4786.29
+"rule-based baseline, export 5 kW",9088.93,63.83,95.79,100.4,101.0,1356.75,0.0,75.0,14240.08,4786.29
+"LP + stored value, export 5 kW",9088.93,63.83,95.79,100.4,101.0,1356.75,0.0,75.0,14240.08,4786.29
+"rule-based baseline, export zero export",9088.93,63.83,95.79,201.39,0.0,1356.75,0.0,75.0,14240.08,4786.29
+"LP + stored value, export zero export",9088.93,63.83,95.79,201.39,0.0,1356.75,0.0,75.0,14240.08,4786.29

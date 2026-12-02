@@ -1,0 +1,7 @@
+subset,controller,grid_import_kWh,grid_dependency_pct,net_cost_cu
+20 smoothest-PV days,rule-based baseline (PV-only charging),2331.5,63.27,15918.97
+20 smoothest-PV days,"LP, PV-only charging",2536.77,68.84,15279.11
+20 smoothest-PV days,"LP, grid charging allowed",3002.29,58.04,14755.25
+20 most variable-PV days,rule-based baseline (PV-only charging),2583.65,64.32,18309.99
+20 most variable-PV days,"LP, PV-only charging",2745.21,68.34,17303.1
+20 most variable-PV days,"LP, grid charging allowed",3255.8,59.25,16653.25

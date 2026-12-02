@@ -1,0 +1,18 @@
+{
+  "best_kappa": {
+    "False": 0.7,
+    "True": 0.7
+  },
+  "tariff": {
+    "off": 4.0,
+    "normal": 6.0,
+    "peak": 9.0
+  },
+  "export_price": 0.0,
+  "split": "2019-09-01",
+  "E_MAX": 30.72,
+  "P_DIS_MAX": 16.3,
+  "P_CH_MAX": 41.2,
+  "test_days": 75,
+  "dev_days": 165
+}

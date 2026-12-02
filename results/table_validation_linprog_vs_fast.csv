@@ -1,0 +1,7 @@
+setting,days_checked,max_abs_SOC_energy_diff_kWh,max_abs_daily_cost_diff_cu
+{'grid_charge': True},6,0.0,0.0
+{'grid_charge': False},6,0.0,0.0
+"{'grid_charge': True, 'p_exp': 0.0}",6,0.0,0.0
+"{'grid_charge': True, 'eta': 0.95, 'e_min': 3.072}",6,0.0,0.0
+"stress-perturbed day, {'grid_charge': True}",1,0.0,0.0
+"stress-perturbed day, {'grid_charge': False}",1,0.0,0.0

@@ -1,0 +1,30 @@
+,value
+samples_total,345600
+"sign_test_samples (mid-range SOC, SOC changing)",294974
+"sign_test_corr(dE,P_BAT)",1.0
+sign_test_same_sign_share,1.0
+sign_test_slope_dE_vs_PBAT_per_min,1.0
+samples_at_SOC100,6708
+share_of_SOC100_with_|P_BAT|<=0.05kW,0.949
+balance_max_abs_residual_kW (LOAD-(PV-BAT-GRID)),1.7763568394002505e-14
+export_share_P_GRID>0,0.436
+SOC0_samples,33773
+SOC0_share_%,9.8
+SOC0_days,70
+SOC0_share_with_|P_BAT|<=0.05kW_%,98.4
+SOC0_episodes,387
+SOC0_share_in_episodes>=60min_%,94.5
+daytime_zero_load_share_%,18.9
+near_idle_days (>=95% zero daytime load),24
+near_idle_days_weekend,20
+near_idle_mean_daily_load_kWh,2.3
+other_days_mean_daily_load_kWh,186.7
+zero_load_share_on_idle_days_%,52.9
+zero_load_on_working_days_leading_(late switch-on)_%,37.6
+daily_saving_vs_load_corr,0.822
+days_load<60kWh,31
+mean_saving_days_load<60kWh_cu,-88.9
+days_load>=60kWh,209
+mean_saving_days_load>=60kWh_cu,53.1
+near_idle_days_all_losses,True
+near_idle_mean_saving_cu,-74.1
