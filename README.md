@@ -1,4 +1,4 @@
-# Forecast-Free Energy Management for Grid-Connected PV–Battery Systems
+# An Adaptive Framework for Real-Time Energy Management and Optimization in Renewable Integrated Smart Grid
 
 A reproducible comparison of rule-based and linear-programming (LP) energy management strategies for a grid-connected solar photovoltaic (PV) and battery system.
 
@@ -309,7 +309,7 @@ J. M. Cespedes Piña, "PV_Battery_EMS_Operational_Dataset," Mendeley Data, Versi
 
 Repository:
 
-Jaisree B, "Forecast-Free Energy Management for Grid-Connected PV–Battery Systems."
+Jaisree B, "An Adaptive Framework for Real-Time Energy Management and Optimization in Renewable Integrated Smart Grid"
 
 ---
 
